@@ -3135,7 +3135,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ============================================================
 react@19.2.4
-(https://github.com/facebook/react.git)
+(https://github.com/react/react.git)
 
 MIT License
 
@@ -3162,7 +3162,7 @@ SOFTWARE.
 
 ============================================================
 react-dom@19.2.4
-(https://github.com/facebook/react.git)
+(https://github.com/react/react.git)
 
 MIT License
 
@@ -3189,7 +3189,7 @@ SOFTWARE.
 
 ============================================================
 scheduler@0.27.0
-(https://github.com/facebook/react.git)
+(https://github.com/react/react.git)
 
 MIT License
 
